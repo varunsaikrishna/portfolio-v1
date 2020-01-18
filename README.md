@@ -1,1 +1,1 @@
-fix: handle edge case in data grouping\n
+fix: handle edge case in data grouping\nfix: resolve null pointer exception in parser\n
