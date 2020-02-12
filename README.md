@@ -1,1 +1,1 @@
-fix: handle edge case in data grouping\nfix: resolve null pointer exception in parser\nfix: typo in documentation\nperf: optimize database queries for dashboard\nfix: resolve null pointer exception in parser\n
+fix: handle edge case in data grouping\nfix: resolve null pointer exception in parser\nfix: typo in documentation\nperf: optimize database queries for dashboard\nfix: resolve null pointer exception in parser\nrefactor: simplify state management\n
